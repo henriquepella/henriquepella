@@ -29,7 +29,7 @@
 
 | Projeto | O que é | Tecnologias |
 |---|---|---|
-| [DemandaTrack](https://github.com/Nathan-Kenzo/PI-II-Time2) | **Projeto Integrador II** (equipe de 5): sistema web de acompanhamento de demandas. Fiz as rotas de detalhes, comentários e edição (GET e PATCH `/demandas/:id`), com permissões por perfil, regras de status, histórico automático e validação de prazo em API de feriados, além das telas de login e cadastro | Node.js, TypeScript, Express, SQL, HTML, CSS, JavaScript |
+| [DemandaTrack](https://github.com/Nathan-Kenzo/PI-II-Time2) | **Projeto Integrador II** (equipe de 5): sistema web de acompanhamento de demandas. Fiz as rotas de detalhes, comentários e edição (GET e PATCH `/demandas/:id`), com permissões por perfil, regras de status, histórico automático e validação de prazo em API de feriados, além das telas de login e cadastro. [PR #69: detalhes e comentários](https://github.com/Nathan-Kenzo/PI-II-Time2/pull/69) · [PR #76: edição e histórico](https://github.com/Nathan-Kenzo/PI-II-Time2/pull/76) | Node.js, TypeScript, Express, SQL, HTML, CSS, JavaScript |
 | [Aldino](https://github.com/henriquepella/Aldino2) | Projeto **freelancer** (2025): análise geoespacial de dados urbanos com mais de 50 visualizações e relatórios em PDF automáticos | Python, Pandas, GeoPandas |
 | Dashboard Fut 360 | Projeto acadêmico: gestão esportiva (atletas, jogos e gastos) | Java, SQL, APIs REST |
 | [Portfólio](https://github.com/henriquepella/portfolio) | Meu site pessoal, publicado na Vercel | Next.js, TypeScript |

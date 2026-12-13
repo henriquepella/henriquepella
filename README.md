@@ -1,14 +1,24 @@
 # Henrique Pella
 
-Desenvolvedor de Software Full Stack em Campinas, SP. Curso Engenharia de Software na PUC-Campinas e trabalho com TypeScript e Python.
+Estudo Engenharia de Software na PUC-Campinas e desenvolvo aplicações web com TypeScript e Python. Tenho interesse em oportunidades de estágio e desenvolvimento júnior em Campinas e região ou em equipes remotas.
 
-## Por onde começar
+## Projetos em destaque
 
-- [Fluxo](https://github.com/henriquepella/fluxo) · Como acompanhar o orçamento de cada categoria ao longo do mês? A interface em React e Next.js consulta uma API em NestJS com Prisma e SQLite. O projeto inclui testes unitários e de ponta a ponta.
-- [Aurora](https://github.com/henriquepella/aurora-assistente) · Como conferir a origem de uma resposta? O assistente seleciona um agente para a pergunta, recupera trechos com BM25 e indica as fontes. Os cálculos financeiros ficam em funções determinísticas, separadas da geração de texto.
+### [Fluxo](https://github.com/henriquepella/fluxo) · Finanças pessoais
 
-## Experiência prática
+Uma aplicação full stack para registrar lançamentos e acompanhar o orçamento de cada categoria ao longo do mês. Integrei a interface em React e Next.js a uma API em NestJS com Prisma e SQLite. O GitHub Actions executa testes unitários e de ponta a ponta.
 
-Desenvolvi uma plataforma em Python que valida dados georreferenciados e gera mapas e relatórios em PDF. Em projetos colaborativos, implementei regras de acesso e histórico de demandas com TypeScript e Oracle, além de relatórios filtráveis com Java e Spring Boot.
+### [Aurora](https://github.com/henriquepella/aurora-assistente) · Consulta a documentos
 
-[Contato pelo LinkedIn](https://www.linkedin.com/in/henriquepella/) · Português e inglês
+Desenvolvi um assistente em Python e FastAPI que usa BM25 para localizar trechos relevantes e mostrar as fontes de cada resposta. Separei os cálculos financeiros da geração de texto para que as mesmas entradas produzam os mesmos resultados.
+
+## Experiência freelancer
+
+Desenvolvi uma plataforma que verifica coordenadas, duplicidades e valores ausentes em planilhas antes de gerar mapas e relatórios técnicos em PDF. Usei Python e FastAPI no processamento e Next.js na interface.
+
+## Contribuições em equipe
+
+- **DemandaTrack** — Implementei regras de acesso e histórico de alterações com TypeScript e Oracle.
+- **Fut360** — Desenvolvi filtros e exportação de relatórios em PDF com Java e Spring Boot.
+
+[Contato pelo LinkedIn](https://www.linkedin.com/in/henriquepella/) · Campinas, SP · Português nativo e inglês avançado

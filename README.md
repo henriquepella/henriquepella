@@ -18,17 +18,15 @@ O assistente localiza trechos com BM25 e cita as fontes. Separei os cálculos fi
 
 ## Projetos para clientes
 
-**LP Veículos** · Em validação  
+**LP Veículos** · Agosto de 2026  
 Levantei com a loja os requisitos do catálogo e do painel de estoque. Validei o caminho de um anúncio, do envio e ordenação das fotos até a marcação do veículo como vendido.
 
-**Aquacultura Brasil** · Em validação  
+**Aquacultura Brasil** · Dezembro de 2026  
 Organizei com a empresa o conteúdo de um catálogo de 36 espécies. Testei a busca por nome popular, os filtros de origem, uso e clima e o pedido de proposta para serviços ambientais.
 
-**Análise geoespacial** · Entregue  
+**Análise geoespacial** · Fevereiro a março de 2025  
 Entreguei uma ferramenta que verifica duplicidades, campos vazios e coordenadas inválidas em planilhas. Automatizei a geração de mapas e relatórios técnicos em PDF com Python.
 
 ## Como trabalho
 
 **Prática em equipe.** No DemandaTrack, implementei permissões e histórico de alterações com TypeScript, Node.js e SQL. No Fut360, desenvolvi filtros e relatórios em PDF com Java e Spring Boot.
-
-**Desenvolvimento com apoio de IA.** Na LP Veículos e na Aquacultura Brasil, especifiquei funcionalidades, integrei e revisei código e validei os fluxos no navegador. Usei Astro e Playwright no projeto da Aquacultura e FastAPI no Aurora, também desenvolvido com IA.

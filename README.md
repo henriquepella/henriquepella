@@ -1,9 +1,9 @@
 # Henrique Pella
 
-**Engenharia de Software na PUC-Campinas** · Campinas, SP · Inglês avançado  
+**Desenvolvedor de Software** · Engenharia de Software na PUC-Campinas · Campinas, SP · Inglês avançado  
 [LinkedIn](https://www.linkedin.com/in/henriquepella/) · [Portfólio](https://portifolio-henrique-aguiar-de-souza-pellas-projects.vercel.app/pt)
 
-Desenvolvo aplicações web e ferramentas de análise de dados. Gosto de trabalhar nos detalhes que ajudam alguém a confiar no resultado, como identificar uma coordenada inválida antes de gerar um mapa ou mostrar a fonte de uma resposta.
+Busco estágio ou uma vaga júnior em desenvolvimento de software. Trabalho com TypeScript e React em aplicações web e com Python na análise de dados. Em um projeto para um cliente, por exemplo, a ferramenta identifica coordenadas inválidas antes que elas apareçam no mapa.
 
 ## Projetos selecionados
 
@@ -16,15 +16,15 @@ Da visão mensal aos lançamentos de cada categoria. Integrei a interface em Rea
 **[Aurora](https://github.com/henriquepella/aurora-assistente) · Consulta a documentos**  
 O assistente localiza trechos com BM25 e cita as fontes. Separei os cálculos financeiros da geração de texto para que as mesmas entradas produzam os mesmos valores.
 
-## Trabalho freelancer
+## Projetos para clientes
 
-**LP Veículos**  
+**LP Veículos** · Em validação  
 Levantei com a loja os requisitos do catálogo e do painel de estoque. Validei o caminho de um anúncio, do envio e ordenação das fotos até a marcação do veículo como vendido.
 
-**Aquacultura Brasil**  
+**Aquacultura Brasil** · Em validação  
 Organizei com a empresa o conteúdo de um catálogo de 36 espécies. Testei a busca por nome popular, os filtros de origem, uso e clima e o pedido de proposta para serviços ambientais.
 
-**Análise geoespacial**  
+**Análise geoespacial** · Entregue  
 Entreguei uma ferramenta que verifica duplicidades, campos vazios e coordenadas inválidas em planilhas. Automatizei a geração de mapas e relatórios técnicos em PDF com Python.
 
 ## Como trabalho

@@ -18,11 +18,15 @@ O assistente localiza trechos com BM25 e cita as fontes. Separei os cálculos fi
 
 ## Projetos para clientes
 
-**LP Veículos** · Agosto de 2026  
-Levantei com a loja os requisitos do catálogo e do painel de estoque. Validei o caminho de um anúncio, do envio e ordenação das fotos até a marcação do veículo como vendido.
+**LP Veículos · Site de revenda com painel de estoque**  
+Agosto de 2026 · JavaScript e Node.js
 
-**Aquacultura Brasil** · Dezembro de 2026  
-Organizei com a empresa o conteúdo de um catálogo de 36 espécies. Testei a busca por nome popular, os filtros de origem, uso e clima e o pedido de proposta para serviços ambientais.
+Quem visita o site pode filtrar e ordenar o estoque, ampliar fotos, consultar a ficha do veículo e iniciar uma conversa pelo WhatsApp com os dados do anúncio. No painel, a loja cadastra e edita veículos, envia várias fotos de uma vez, escolhe a capa, reorganiza a galeria e marca anúncios como vendidos.
+
+**Aquacultura Brasil · Site institucional de piscicultura e serviços ambientais**  
+Dezembro de 2026 · Astro e TypeScript
+
+O catálogo permite buscar 36 espécies pelo nome popular, filtrar por origem, uso e clima e pedir uma cotação pelo WhatsApp com a espécie selecionada. Para serviços como resgate e monitoramento de peixes, o formulário adapta os campos à demanda e prepara a solicitação de proposta para o visitante revisar e enviar.
 
 **Análise geoespacial** · Fevereiro a março de 2025  
 Entreguei uma ferramenta que verifica duplicidades, campos vazios e coordenadas inválidas em planilhas. Automatizei a geração de mapas e relatórios técnicos em PDF com Python.

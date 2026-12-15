@@ -2,7 +2,7 @@
 
 **Desenvolvedor de Software** · Engenharia de Software na PUC-Campinas · Conclusão prevista em dez/2027  
 Campinas, SP · Português nativo · Inglês avançado  
-[LinkedIn](https://www.linkedin.com/in/henriquepella/) · [Portfólio](https://portifolio-henrique-aguiar-de-souza-pellas-projects.vercel.app/pt) · [Currículo em PDF](https://portifolio-henrique-aguiar-de-souza-pellas-projects.vercel.app/cv/Curriculo_Henrique_Pella_PT.pdf) · [English résumé](https://portifolio-henrique-aguiar-de-souza-pellas-projects.vercel.app/cv/Resume_Henrique_Pella_EN.pdf)
+[LinkedIn](https://www.linkedin.com/in/henriquepella/) · [Portfólio](https://www.henriquepella.com.br/pt) · [Currículo em PDF](https://www.henriquepella.com.br/cv/Curriculo_Henrique_Pella_PT.pdf) · [English résumé](https://www.henriquepella.com.br/cv/Resume_Henrique_Pella_EN.pdf)
 
 Busco estágio ou uma vaga efetiva de desenvolvedor júnior em Campinas e região ou em equipe remota. Tenho disponibilidade das **12h às 18h** nos dois casos.
 
@@ -21,21 +21,21 @@ Desenvolvi o assistente em Python e FastAPI. Ele localiza trechos com BM25 e cit
 
 ## Projetos para clientes
 
-**[Aquacultura Brasil](https://portifolio-henrique-aguiar-de-souza-pellas-projects.vercel.app/pt/projects/aquacultura-brasil) · Site institucional e catálogo de 36 espécies**  
+**[Aquacultura Brasil](https://www.henriquepella.com.br/pt/projects/aquacultura-brasil) · Site institucional e catálogo de 36 espécies**  
 Dezembro de 2026 · Astro e TypeScript
 
 Organizei o catálogo para que os produtores possam buscar espécies pelo nome popular, filtrar por origem, uso e clima e pedir uma cotação pelo WhatsApp com a espécie selecionada. Para serviços como resgate e monitoramento de peixes, o formulário adapta os campos à demanda e prepara a solicitação de proposta para o visitante revisar e enviar.
 
-**[LP Veículos](https://portifolio-henrique-aguiar-de-souza-pellas-projects.vercel.app/pt/projects/lp-veiculos) · Site de revenda com painel de estoque**  
+**[LP Veículos](https://www.henriquepella.com.br/pt/projects/lp-veiculos) · Site de revenda com painel de estoque**  
 Agosto de 2026 · JavaScript e Node.js
 
 Desenvolvi o site da revenda e o painel de estoque. Quem visita o site pode filtrar e ordenar o estoque, ampliar fotos, consultar a ficha do veículo e iniciar uma conversa pelo WhatsApp com os dados do anúncio. No painel, a loja cadastra e edita veículos, envia várias fotos de uma vez, escolhe a capa, reorganiza a galeria e marca anúncios como vendidos.
 
-**[Análise geoespacial](https://portifolio-henrique-aguiar-de-souza-pellas-projects.vercel.app/pt/projects/geoespacial) · Mapas e relatórios técnicos**  
+**[Análise geoespacial](https://www.henriquepella.com.br/pt/projects/geoespacial) · Mapas e relatórios técnicos**  
 Fevereiro a março de 2025 · Python, FastAPI e Next.js
 
 Entreguei uma ferramenta que verifica duplicidades, campos vazios e coordenadas inválidas em planilhas. Automatizei a geração de mapas e relatórios técnicos em PDF com Python.
 
 ## Projetos em equipe
 
-No [DemandaTrack](https://portifolio-henrique-aguiar-de-souza-pellas-projects.vercel.app/pt/projects/demandatrack), implementei permissões e histórico de alterações com TypeScript, Node.js e SQL. No [Fut360](https://portifolio-henrique-aguiar-de-souza-pellas-projects.vercel.app/pt/projects/fut360), desenvolvi filtros e relatórios em PDF com Java e Spring Boot.
+No [DemandaTrack](https://www.henriquepella.com.br/pt/projects/demandatrack), implementei permissões e histórico de alterações com TypeScript, Node.js e SQL. No [Fut360](https://www.henriquepella.com.br/pt/projects/fut360), desenvolvi filtros e relatórios em PDF com Java e Spring Boot.

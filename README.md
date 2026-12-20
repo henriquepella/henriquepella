@@ -14,7 +14,7 @@ Na faculdade, usei Python, C, Java e JavaScript em trabalhos de programação. E
 
 ## Projetos para clientes
 
-Participei da definição de requisitos e da revisão do código e das funcionalidades. Usei IA como apoio na implementação.
+Participei da definição de requisitos e da revisão do código e das funcionalidades.
 
 - **[Aquacultura Brasil](https://www.henriquepella.com.br/pt/projects/aquacultura-brasil)** · O catálogo permite buscar 36 espécies pelo nome popular, filtrar por clima, uso e origem e pedir uma cotação pelo WhatsApp.
 - **[LP Veículos](https://www.henriquepella.com.br/pt/projects/lp-veiculos)** · A loja pode atualizar o estoque e marcar veículos vendidos. Quem consulta um anúncio pode enviar os dados do veículo pelo WhatsApp.

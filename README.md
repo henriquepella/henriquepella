@@ -1,7 +1,7 @@
 # Henrique Pella
 
 **Estudante de Engenharia de Software na PUC-Campinas** · Campinas, SP  
-[LinkedIn](https://www.linkedin.com/in/henriquepella/) · [Portfólio](https://www.henriquepella.com.br/pt) · [Currículo (PDF)](https://www.henriquepella.com.br/cv/Curriculo_Henrique_Pella.pdf) · [Résumé (PDF)](https://www.henriquepella.com.br/cv/Resume_Henrique_Pella.pdf)
+[LinkedIn](https://www.linkedin.com/in/henriquepella/) · [Portfólio](https://www.henriquepella.com.br/pt)
 
 Concluí o sexto semestre e tenho previsão de formatura em dezembro de 2027. Busco estágio ou vaga júnior em desenvolvimento de software, em Campinas e região ou em equipe remota. Tenho disponibilidade em tempo integral e inglês avançado.
 

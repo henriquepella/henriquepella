@@ -3,9 +3,13 @@
 **Estudante de Engenharia de Software na PUC-Campinas** · Campinas, SP  
 [LinkedIn](https://www.linkedin.com/in/henriquepella/) · [Portfólio](https://www.henriquepella.com.br/pt)
 
-Concluí o sexto semestre e tenho previsão de formatura em dezembro de 2027. Busco estágio ou vaga júnior em desenvolvimento de software, em Campinas e região ou em equipe remota. Tenho disponibilidade das 12h às 18h e inglês avançado.
+Concluí o sexto semestre e tenho previsão de formatura em dezembro de 2027. Busco estágio ou vaga júnior em desenvolvimento de software, em Campinas e região ou em equipe remota. Tenho disponibilidade em tempo integral e inglês avançado.
 
 Na faculdade, usei Python, C, Java e JavaScript em trabalhos de programação. Em desenvolvimento web, trabalhei com HTML, CSS, Node.js e MySQL. Usei Git e GitHub nos projetos em equipe e aprendi a publicar meus projetos na Vercel por conta própria.
+
+## Projetos em destaque
+
+[DemandaTrack](https://www.henriquepella.com.br/pt/projects/demandatrack) · [Fut360](https://www.henriquepella.com.br/pt/projects/fut360) · [Biblioteca Java](https://github.com/henriquepella/Biblioteca-java) · [Fluxo](https://github.com/henriquepella/fluxo) · [Aurora](https://github.com/henriquepella/aurora-assistente) · [Código do portfólio](https://github.com/henriquepella/portfolio)
 
 ## Projetos da faculdade
 
